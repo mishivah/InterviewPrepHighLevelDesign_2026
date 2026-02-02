@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/src/main/java/com/mishivah/prototype/pool/ConnectionWrapper.java;/Users/mishivah/workplace/InterviewPrepHighLevelDesign_2026/ConnectionPoolPrototype/src/main/java/com/mishivah/prototype/pool/PooledConnection.java;/Users/mishivah/workplace/InterviewPrepHighLevelDesign_2026/ConnectionPoolPrototype/src/main/java/com/mishivah/prototype/pool/SimpleConnectionPool.java;/Users/mishivah/workplace/InterviewPrepHighLevelDesign_2026/ConnectionPoolPrototype/src/main/java/com/mishivah/prototype/Main.java" />
+  </component>
+</project>

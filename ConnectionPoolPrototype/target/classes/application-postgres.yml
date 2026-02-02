@@ -1,0 +1,28 @@
+# Spring Boot Configuration for PostgreSQL (running in Finch)
+# Use with: mvn spring-boot:run -Dspring-boot.run.profiles=postgres
+
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ConnectionPoolPrototype-PostgreSQL
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/testdb
+    username: postgres
+    password: postgres123
+    driver-class-name: org.postgresql.Driver
+
+    hikari:
+      pool-name: PostgresHikariPool
+      minimum-idle: 2
+      maximum-pool-size: 10
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+
+logging:
+  level:
+    com.zaxxer.hikari: DEBUG
+    com.mishivah: DEBUG

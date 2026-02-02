@@ -1,0 +1,29 @@
+# Spring Boot Configuration for SQL Server (running in Finch)
+# Use with: mvn spring-boot:run -Dspring-boot.run.profiles=sqlserver
+
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ConnectionPoolPrototype-SQLServer
+
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=testdb;encrypt=false;trustServerCertificate=true
+    username: sa
+    password: YourStrong@Password123
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+    hikari:
+      pool-name: SQLServerHikariPool
+      minimum-idle: 2
+      maximum-pool-size: 10
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+      connection-test-query: SELECT 1
+
+logging:
+  level:
+    com.zaxxer.hikari: DEBUG
+    com.mishivah: DEBUG
